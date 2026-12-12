@@ -6,8 +6,9 @@ merged as `9373054` under Michael's delegation. The public presentation refresh
 in [PR #55](https://github.com/cutler-sg/sensible-claude-code-defaults/pull/55),
 merged as `09f12d1`, ships in the same version: it changes the README, media,
 and Marketplace metadata only, so the product bundle verified below is
-unchanged. Publication was scheduled for 2026-10-23 and the changelog dated
-accordingly.
+unchanged. The October and November publication dates passed without a tag.
+The [final release plan](../plans/fix-release-1.2.1.md) covers the December 12
+candidate, including the toolchain updates in #59, #62, #63 and #65.
 
 ## Release notes
 
@@ -26,7 +27,7 @@ patched to resolve the current audit findings. They are not bundled in the
 extension. The previous UX review and Azure Foundry research are preserved,
 with future work tracked in [the maintenance backlog](maintenance-backlog.md).
 
-## Validation
+## October candidate validation
 
 - Frozen installation and dependency audit pass. Lint and typechecking pass.
 - Unit tests: 2,094 pass, two existing skips, across 57 files. Six new regression
@@ -75,15 +76,12 @@ namespace/token configuration.
 
 ## Publication handoff
 
-1. Review and merge PR #54 after all final checks pass. No other product PR is
-   needed for the captured fixes; preserved research remains a future proposal.
-2. Select the publication date, update the changelog's Unreleased date through
-   the normal reviewed flow, and verify the exact merged release commit.
-3. Follow [the release runbook](releasing.md) to create and push only the
+1. Verify the final release PR checks and the exact merged release commit.
+2. Follow [the release runbook](releasing.md) to create and push only the
    annotated `v1.2.1` tag. Its even minor selects stable publication. Verify the
    tag matches `package.json` before pushing; the tag triggers Marketplace
    submission.
-4. Confirm the Release workflow actually published, verify version 1.2.1 and
+3. Confirm the Release workflow actually published, verify version 1.2.1 and
    the stable channel in the Marketplace, then attach that workflow's exact
    VSIX to the GitHub release with the notes above.
 
