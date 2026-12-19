@@ -24,8 +24,7 @@ export interface SchemaProblem {
 }
 
 export type ValidationResult =
-  | { ok: true; manifest: Manifest }
-  | { ok: false; problems: SchemaProblem[] };
+  { ok: true; manifest: Manifest } | { ok: false; problems: SchemaProblem[] };
 
 /** Longer than any legitimate notice; a manifest is advice, not a document. */
 const MAX_NOTICE_LENGTH = 200;

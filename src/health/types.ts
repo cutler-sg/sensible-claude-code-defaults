@@ -63,8 +63,7 @@ export type Level = "pass" | "info" | "warning" | "error" | "skipped";
 
 /** Remediations are references to commands the UI layer registers (FR-6). */
 export type Remediation =
-  | { kind: "command"; command: string; title: string; args?: readonly unknown[] }
-  | { kind: "none" };
+  { kind: "command"; command: string; title: string; args?: readonly unknown[] } | { kind: "none" };
 
 export interface CheckResult {
   id: CheckId;
