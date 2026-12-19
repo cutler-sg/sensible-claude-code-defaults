@@ -2,14 +2,7 @@ import type { Manifest } from "../manifest/types.js";
 
 export type ModelFamily = "opus" | "sonnet" | "haiku";
 export type ProcessingScope =
-  | "global"
-  | "us"
-  | "eu"
-  | "apac"
-  | "au"
-  | "jp"
-  | "regional"
-  | "unknown";
+  "global" | "us" | "eu" | "apac" | "au" | "jp" | "regional" | "unknown";
 export interface ModelTarget {
   id: string;
   sourceRegions: string[];
